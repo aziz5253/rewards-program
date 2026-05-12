@@ -69,7 +69,7 @@ public class RewardsServiceImpl implements RewardsService {
         }
         else if(dollars>FIFTY_DOLLARS.intValue()){
             // Points for amount between $50 and $100 (1 point per dollar)
-            points+=(dollars-FIFTY_DOLLARS.intValue())*TWO_POINTS;
+            points+=(dollars-FIFTY_DOLLARS.intValue())*ONE_POINT;
         }
 
         return points;
